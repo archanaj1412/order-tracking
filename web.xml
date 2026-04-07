@@ -1,0 +1,10 @@
+<web-app>
+    <servlet>
+        <servlet-name>TrackOrderServlet</servlet-name>
+        <servlet-class>TrackOrderServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>TrackOrderServlet</servlet-name>
+        <url-pattern>/TrackOrderServlet</url-pattern>
+    </servlet-mapping>
+</web-app>

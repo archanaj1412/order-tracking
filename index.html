@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html ng-app="orderApp">
+<head>
+    <title>Order Tracking System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="js/app.js"></script>
+</head>
+<body ng-controller="mainController">
+    <h1>📦 Order Tracking System</h1>
+    <input type="text" ng-model="orderId" placeholder="Enter Order ID">
+    <button ng-click="trackOrder()">Track</button>
+
+    <div ng-if="order">
+        <h2>Status: {{order.status}}</h2>
+        <p>Location: {{order.location}}</p>
+        <p>ETA: {{order.eta}}</p>
+    </div>
+</body>
+</html>
